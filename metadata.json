@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AI My Vocab Book",
+  "description": "A smart vocabulary app that uses Gemini to extract words from photos of your study materials and offers customized review modes for English, Japanese, and Chinese.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
